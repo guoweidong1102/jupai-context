@@ -1,0 +1,8 @@
+{
+  "autoPullOnBoot": true,
+  "autoPullInterval": 10,
+  "autoPushInterval": 10,
+  "pullBeforePush": true,
+  "autoCommitMessage": "docs: sync Obsidian context",
+  "disablePush": false
+}
